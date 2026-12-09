@@ -16,6 +16,6 @@
 
 強化学習の基礎としてよく取り上げられる、最短経路探索問題のプログラムです。
 
-<--
+<--!
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mkatsumata-uos/study_Q-Learning/blob/main/study_Q_Learning_maze.ipynb)
 -->
